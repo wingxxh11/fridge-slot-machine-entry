@@ -20,6 +20,7 @@ def main() -> None:
     assert "\n" not in LINE
     assert LINE.endswith(".")
     assert len(LINE.split()) == 20
+    assert "4 cold meatballs" in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE)
